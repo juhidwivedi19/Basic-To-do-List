@@ -9,4 +9,5 @@ function App() {
     <footer><span>DAYMARK</span><span>Small steps count.</span></footer>
   </main>;
 }
-createRoot(document.getElementById('root')!).render(<React.StrictMode><App /></React.StrictMode>);
+createRoot(document.getElementById('root')).render(<React.StrictMode><App /></React.StrictMode>);
+
